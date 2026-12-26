@@ -78,16 +78,11 @@
 }
 
 .yiwu-milestone-detail {
-  display: flex;
-  align-items: center;
-  gap: 36px;
+  display: grid;
+  gap: 28px;
   padding: 28px 32px;
   border-top: 1px solid rgba(255, 255, 255, 0.13);
   background: #061c2c;
-}
-
-.yiwu-milestone-detail > div {
-  flex: 1;
 }
 
 .yiwu-milestone-detail .ey-kicker {
@@ -125,6 +120,70 @@
   font-size: 14px;
   font-weight: 800;
   line-height: 1.4;
+}
+
+.yiwu-milestone-actions,
+.yiwu-chat-actions {
+  display: flex;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.yiwu-milestone-actions {
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.yiwu-chat-actions {
+  align-items: flex-start;
+}
+
+.yiwu-chat-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 48px;
+  min-width: 118px;
+  padding: 12px 18px;
+  border: 1px solid #edcc91;
+  border-radius: var(--radius);
+  background: transparent;
+  color: #fff0d2;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.yiwu-chat-button svg {
+  display: block;
+  flex: none;
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+}
+
+.yiwu-wechat svg {
+  width: 24px;
+  height: 24px;
+}
+
+.yiwu-whatsapp {
+  border-color: #7fceaa;
+  color: #a9e9c6;
+}
+
+.yiwu-chat-button:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.yiwu-chat-button:focus-visible {
+  outline: 3px solid #0070b8;
+  outline-offset: 4px;
 }
 
 .yiwu-enquiry:hover {
@@ -229,6 +288,40 @@
   color: #b6c7d0;
 }
 
+.yiwu-office-contacts {
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.yiwu-office-contacts p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  margin: 0;
+}
+
+.yiwu-office-contacts span {
+  color: #b6c7d0;
+}
+
+.yiwu-office-contacts a {
+  color: #edcc91;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.yiwu-office-contacts a:hover {
+  text-decoration: underline;
+}
+
+.yiwu-office-contacts a:focus-visible {
+  outline: 2px solid #edcc91;
+  outline-offset: 3px;
+}
+
 .yiwu-map-link {
   display: flex;
   align-items: center;
@@ -288,8 +381,6 @@
   }
 
   .yiwu-milestone-detail {
-    align-items: flex-start;
-    flex-direction: column;
     gap: 24px;
   }
 }
@@ -329,6 +420,11 @@
   .yiwu-enquiry {
     width: 100%;
     gap: 12px;
+  }
+
+  .yiwu-chat-actions,
+  .yiwu-chat-button {
+    flex: 1;
   }
 
   .yiwu-office-address {
